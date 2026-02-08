@@ -1,0 +1,5 @@
+{
+  "name": "JellyCharts 3D",
+  "description": "An interactive, ultra-realistic 3D bar chart where bars are made of jelly. Users can pull, drag, and release bars to see elastic physics in action.",
+  "requestFramePermissions": []
+}
